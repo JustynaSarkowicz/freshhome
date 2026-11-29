@@ -96,6 +96,7 @@ a:hover { color: var(--zielen-ciemna); }
 .hero__notka { font-size: 0.875rem; color: var(--tekst-drugi); margin-top: 14px; }
 .hero__ilustracja { margin: 0; }
 .hero__tlo { background: var(--zielen); border-radius: 24px; padding: 28px 20px; }
+.hero__tlo img { width: 100%; max-width: 440px; margin: 0 auto; }
 .hero__ilustracja figcaption { font-size: 0.8125rem; color: var(--tekst-drugi); margin-top: 8px; }
 
 .korzysci { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
