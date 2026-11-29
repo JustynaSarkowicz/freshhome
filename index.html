@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FreshHome – pranie tapicerki z dojazdem w Krakowie</title>
+  <meta name="description" content="Projekt edukacyjny. Pranie tapicerki, materacy i dywanów z dojazdem w Krakowie – orientacyjny cennik i bezpłatna wycena e-mailem.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Pasek informacyjny: stale widoczny u góry strony -->
+  <div class="pasek" role="note">
+    <strong>Projekt edukacyjny.</strong> FreshHome to fikcyjna firma – oferta, ceny i formularz służą wyłącznie demonstracji.
+  </div>
+
+  <header class="naglowek kontener">
+    <a class="logo" href="#hero" aria-label="FreshHome – początek strony">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="9" fill="#0E5A43"/><path d="M10 18 L18 11 L26 18 V26 H10 Z" fill="none" stroke="#E8F3EE" stroke-width="2.2" stroke-linejoin="round"/><circle cx="18" cy="21" r="2.4" fill="#FFD54A"/></svg>
+      FreshHome
+    </a>
+    <nav aria-label="Sekcje strony">
+      <ul class="menu">
+        <li><a href="#cennik">Cennik</a></li>
+        <li><a href="#jak-to-dziala">Jak to działa</a></li>
+        <li><a href="#pytania">Pytania</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. Sekcja główna (hero) -->
+    <section id="hero" class="hero kontener" aria-labelledby="hero-tytul">
+      <div class="hero__tekst">
+        <h1 id="hero-tytul">Plamy na kanapie?</h1>
+        <p class="hero__podtytul">Pranie tapicerki, materacy i dywanów z dojazdem w Krakowie.</p>
+        <p class="hero__opis">Przyjeżdżamy do Ciebie i pierzemy kanapy, narożniki, fotele, materace oraz dywany na miejscu, w Twoim mieszkaniu. Niczego nie musisz wynosić ani przewozić.</p>
+        <div class="hero__akcje">
+          <a id="cta-hero" class="cta" href="#wycena" data-cta-location="hero">Poproś o bezpłatną wycenę</a>
+          <a class="link-cennik" href="#cennik">Sprawdź cennik</a>
+        </div>
+        <p class="hero__notka">Wycena jest bezpłatna i niewiążąca. Odpowiadamy e-mailem w ciągu 1 dnia roboczego.</p>
+      </div>
+      <figure class="hero__ilustracja">
+        <div class="hero__tlo">
+          <img src="assets/ilustracja-kanapa.svg" alt="" width="400" height="260">
+        </div>
+        <figcaption>Ilustracja poglądowa.</figcaption>
+      </figure>
+      <ul class="korzysci">
+        <li><p class="korzysci__tytul">Pranie w Twoim mieszkaniu</p><p>Bez transportowania mebli, materacy i dywanów.</p></li>
+        <li><p class="korzysci__tytul">Cennik od razu na stronie</p><p>Widełki cen widzisz, zanim podasz jakiekolwiek dane.</p></li>
+        <li><p class="korzysci__tytul">Bezpłatna wycena e-mailem</p><p>Niewiążąca, w ciągu 1 dnia roboczego.</p></li>
+        <li><p class="korzysci__tytul">Dojazd bez opłat</p><p>W granicach Krakowa.</p></li>
+      </ul>
+    </section>
+
+    <!-- 2. Cennik orientacyjny (sekcja oferty) -->
+    <section id="cennik" class="sekcja sekcja--ciemna" data-section-id="cennik" aria-labelledby="cennik-tytul">
+      <div class="kontener dwie-kolumny">
+        <div>
+          <h2 id="cennik-tytul" class="tytul-sekcji">Orientacyjne ceny prania</h2>
+          <p class="wstep">Widełki cenowe pokazujemy od razu, bez formularza i bez podawania danych. Cena zależy od rodzaju i wielkości przedmiotu, liczby sztuk oraz stopnia zabrudzenia.</p>
+          <ul class="lista-zasad">
+            <li>Dolna granica widełek dotyczy lekkich zabrudzeń, górna – silnych zabrudzeń lub zapachu.</li>
+            <li>Minimalna wartość zlecenia wynosi 150 zł. Przy zleceniach o niższej wartości obowiązuje kwota minimalna.</li>
+            <li>Dojazd w granicach Krakowa jest bezpłatny. Poza Krakowem usługa nie jest świadczona.</li>
+            <li>Ostateczną cenę podajemy w wycenie e-mailowej i potwierdzamy na miejscu przed rozpoczęciem pracy. Jeśli stan przedmiotu różni się od opisu, możesz zrezygnować bez kosztów.</li>
+          </ul>
+          <a id="cta-cennik" class="cta" href="#wycena" data-cta-location="cennik">Poproś o bezpłatną wycenę</a>
+        </div>
+        <div class="karta">
+          <table class="cennik">
+            <caption>Cennik orientacyjny <span>(ceny brutto)</span></caption>
+            <tbody>
+              <tr><th scope="row">Fotel</th><td>50–90 zł</td></tr>
+              <tr><th scope="row">Kanapa 2-osobowa</th><td>130–180 zł</td></tr>
+              <tr><th scope="row">Kanapa 3-osobowa</th><td>160–220 zł</td></tr>
+              <tr><th scope="row">Narożnik</th><td>200–320 zł</td></tr>
+              <tr><th scope="row">Materac jednoosobowy (obie strony)</th><td>80–120 zł</td></tr>
+              <tr><th scope="row">Materac dwuosobowy (obie strony)</th><td>120–180 zł</td></tr>
+              <tr><th scope="row">Dywan</th><td>12–18 zł za m²</td></tr>
+              <tr><th scope="row">Dojazd w granicach Krakowa</th><td><span class="znacznik">0 zł</span></td></tr>
+            </tbody>
+          </table>
+          <p class="karta__notka">Minimalna wartość zlecenia: 150 zł.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Jak działa usługa -->
+    <section id="jak-to-dziala" class="sekcja sekcja--biala" aria-labelledby="jak-tytul">
+      <div class="kontener">
+        <h2 id="jak-tytul" class="tytul-sekcji waski">Od prośby o wycenę do prania u Ciebie w domu</h2>
+        <ol class="kroki">
+          <li><span class="kroki__nr" aria-hidden="true">1</span><h3>Opisz, co mamy wyprać</h3><p>Wyślij prośbę o wycenę przez formularz: rodzaj przedmiotu, liczba sztuk i stopień zabrudzenia.</p></li>
+          <li><span class="kroki__nr" aria-hidden="true">2</span><h3>Dostajesz wycenę e-mailem</h3><p>W ciągu 1 dnia roboczego podajemy kwotę lub widełki i proponujemy terminy. Wycena jest bezpłatna i niewiążąca.</p></li>
+          <li><span class="kroki__nr" aria-hidden="true">3</span><h3>Pierzemy u Ciebie</h3><p>Od poniedziałku do soboty, w Twoim mieszkaniu. Pranie jednej kanapy trwa zwykle 1–2 godziny.</p></li>
+          <li><span class="kroki__nr" aria-hidden="true">4</span><h3>Tapicerka schnie</h3><p>Zwykle 4–8 godzin, zależnie od materiału i wentylacji. Do wyschnięcia nie korzystaj z mebla, a dzieci i zwierzęta nie powinny mieć do niego dostępu.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 4. Cena i efekt (odpowiedź na główną obiekcję) -->
+    <section id="efekt" class="sekcja" aria-labelledby="efekt-tytul">
+      <div class="kontener dwie-kolumny">
+        <div>
+          <h2 id="efekt-tytul" class="tytul-sekcji">Czy plamy zejdą? Mówimy o tym przed praniem.</h2>
+          <p class="wstep">Nie obiecujemy, że usuniemy każdą plamę i każdy zapach. Pranie usuwa lub rozjaśnia wiele typowych zabrudzeń użytkowych, ale efekt zależy od kilku czynników.</p>
+          <p class="wyroznienie">Zanim zaczniemy, mówimy Ci, których zabrudzeń prawdopodobnie nie da się usunąć.</p>
+          <p class="metoda"><strong>Metoda:</strong> pranie ekstrakcyjne – odkurzenie, odplamianie, nałożenie roztworu i jego odessanie. Używamy środków do prania tapicerki domowej, dozowanych zgodnie z zaleceniami producenta.</p>
+        </div>
+        <ul class="czynniki">
+          <li><h3>Rodzaj plamy</h3><p>Np. kawa, sok, tłuszcz.</p></li>
+          <li><h3>Wiek plamy</h3><p>Jak dawno powstało zabrudzenie.</p></li>
+          <li><h3>Materiał</h3><p>Rodzaj tkaniny obicia, materaca lub dywanu.</p></li>
+          <li><h3>Zapachy</h3><p>Usuwamy zapachy z zabrudzeń powierzchniowych. Zapachy, które wniknęły głęboko w wypełnienie (np. mocz zwierząt), mogą pozostać.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 5. Najczęstsze pytania -->
+    <section id="pytania" class="sekcja sekcja--biala" aria-labelledby="pytania-tytul">
+      <div class="kontener kontener--waski">
+        <h2 id="pytania-tytul" class="tytul-sekcji">Najczęstsze pytania</h2>
+        <div class="faq">
+          <details><summary>Ile trwa pranie i schnięcie?</summary><p>Pranie jednej kanapy trwa zwykle 1–2 godziny. Tapicerka schnie zwykle 4–8 godzin, zależnie od materiału i wentylacji.</p></details>
+          <details><summary>Jak przygotować mebel do prania?</summary><p>Zdejmij z mebla koce, poduszki dekoracyjne i drobne przedmioty oraz zapewnij do niego swobodny dostęp. Potrzebujemy też dostępu do gniazdka elektrycznego.</p></details>
+          <details><summary>Mam dzieci i zwierzęta. Na co uważać?</summary><p>Do wyschnięcia nie należy korzystać z mebla, a dzieci i zwierzęta nie powinny mieć do niego dostępu.</p></details>
+          <details><summary>Gdzie dojeżdżacie?</summary><p>W granicach administracyjnych Krakowa, bez opłat za dojazd. Poza Krakowem usługa nie jest świadczona.</p></details>
+          <details><summary>Czy wycena do czegoś zobowiązuje?</summary><p>Nie. Wycena jest bezpłatna i niewiążąca. Ostateczną cenę potwierdzamy na miejscu przed rozpoczęciem pracy – jeśli stan przedmiotu różni się od opisu, możesz zrezygnować bez kosztów.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Formularz prośby o wycenę -->
+    <section id="wycena" class="sekcja sekcja--najciemniejsza" aria-labelledby="wycena-tytul">
+      <div class="kontener dwie-kolumny">
+        <div>
+          <h2 id="wycena-tytul" class="tytul-sekcji">Poproś o bezpłatną wycenę</h2>
+          <p class="wstep">Opisz, co mamy wyprać. Odpowiemy e-mailem w ciągu 1 dnia roboczego – podamy kwotę lub widełki i zaproponujemy terminy.</p>
+          <ul class="lista-zasad">
+            <li>Wycena bezpłatna i niewiążąca</li>
+            <li>Dojazd w granicach Krakowa bez opłat</li>
+            <li>Jedna prośba dotyczy jednego rodzaju przedmiotu – pozostałe opisz w polu „Opis zabrudzenia”.</li>
+          </ul>
+        </div>
+        <div class="karta karta--formularz">
+          <p class="notka-demo" role="note"><strong>Formularz demonstracyjny.</strong> To projekt edukacyjny – wpisane dane nie są nigdzie wysyłane ani zapisywane.</p>
+
+          <!-- Pola nie mają atrybutu name, a formularz nie ma action – dane nie trafią na serwer ani do adresu URL. -->
+          <form id="form-wycena" data-form-id="wycena" novalidate>
+            <fieldset id="pola-formularza">
+              <legend class="sr-only">Dane do wyceny</legend>
+              <p class="obowiazkowe">Pola oznaczone <span aria-hidden="true">*</span> są obowiązkowe.</p>
+
+              <div class="pole">
+                <label for="f-imie">Imię <span class="wym" aria-hidden="true">*</span></label>
+                <input id="f-imie" type="text" autocomplete="given-name" required aria-describedby="b-imie">
+                <p id="b-imie" class="blad" hidden></p>
+              </div>
+
+              <div class="pole">
+                <label for="f-email">Adres e-mail <span class="wym" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" autocomplete="email" required aria-describedby="p-email b-email">
+                <p id="p-email" class="podpowiedz">Na ten adres wyślemy wycenę.</p>
+                <p id="b-email" class="blad" hidden></p>
+              </div>
+
+              <div class="pole-para">
+                <div class="pole">
+                  <label for="f-rodzaj">Rodzaj przedmiotu <span class="wym" aria-hidden="true">*</span></label>
+                  <select id="f-rodzaj" required aria-describedby="b-rodzaj">
+                    <option value="">Wybierz…</option>
+                    <option value="fotel">Fotel</option>
+                    <option value="kanapa_2">Kanapa 2-osobowa</option>
+                    <option value="kanapa_3">Kanapa 3-osobowa</option>
+                    <option value="naroznik">Narożnik</option>
+                    <option value="materac_1">Materac jednoosobowy</option>
+                    <option value="materac_2">Materac dwuosobowy</option>
+                    <option value="dywan">Dywan</option>
+                  </select>
+                  <p id="b-rodzaj" class="blad" hidden></p>
+                </div>
+                <div class="pole">
+                  <label for="f-liczba">Liczba sztuk <span class="wym" aria-hidden="true">*</span></label>
+                  <input id="f-liczba" type="number" inputmode="numeric" min="1" max="10" step="1" value="1" required aria-describedby="b-liczba">
+                  <p id="b-liczba" class="blad" hidden></p>
+                </div>
+              </div>
+
+              <div class="pole" id="pole-powierzchnia" hidden>
+                <label for="f-powierzchnia">Powierzchnia dywanu (m²) <span class="wym" aria-hidden="true">*</span></label>
+                <input id="f-powierzchnia" type="number" inputmode="decimal" min="1" max="40" step="0.5" aria-describedby="b-powierzchnia" disabled>
+                <p id="b-powierzchnia" class="blad" hidden></p>
+              </div>
+
+              <div class="pole">
+                <label for="f-stopien">Stopień zabrudzenia <span class="wym" aria-hidden="true">*</span></label>
+                <select id="f-stopien" required aria-describedby="b-stopien">
+                  <option value="">Wybierz…</option>
+                  <option value="lekkie">Lekkie (odświeżenie)</option>
+                  <option value="plamy">Widoczne plamy</option>
+                  <option value="silne">Silne zabrudzenia lub zapach</option>
+                </select>
+                <p id="b-stopien" class="blad" hidden></p>
+              </div>
+
+              <div class="pole">
+                <label for="f-opis">Opis zabrudzenia (opcjonalnie)</label>
+                <textarea id="f-opis" rows="4" maxlength="500" placeholder="Nie wpisuj adresu ani numeru telefonu" aria-describedby="p-opis b-opis"></textarea>
+                <p id="p-opis" class="podpowiedz"><span id="licznik-opis">0</span> / 500 znaków</p>
+                <p id="b-opis" class="blad" hidden></p>
+              </div>
+
+              <button id="przycisk-wyslij" class="cta cta--pelny" type="submit">Wyślij prośbę o wycenę</button>
+            </fieldset>
+          </form>
+
+          <div id="komunikat-sukces" class="sukces" role="status" tabindex="-1" hidden>
+            <p><strong>Demonstracja zakończona — dane nie zostały wysłane.</strong></p>
+            <p>To projekt edukacyjny – prośba o wycenę nie trafiła do żadnej firmy, a wpisane dane nie zostały zapisane.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="stopka">
+    <div class="kontener stopka__uklad">
+      <div>
+        <p class="stopka__logo">FreshHome</p>
+        <p>Projekt edukacyjny. FreshHome jest firmą fikcyjną – oferta, ceny i przebieg usługi służą wyłącznie demonstracji. Podmiotem odpowiedzialnym za stronę są autorzy projektu studenckiego.</p>
+      </div>
+      <div id="cookies">
+        <h2 class="stopka__tytul">Cookies i narzędzia analityczne</h2>
+        <p>Po Twojej zgodzie używamy: Google Analytics 4 (dostawca: Google) i Microsoft Clarity (dostawca: Microsoft) (zgoda analityczna – statystyki ruchu, mapy cieplne i nagrania sesji) oraz Meta Pixel (dostawca: Meta; zgoda marketingowa – pomiar w scenariuszu kampanii na Facebooku). Tagami zarządza Google Tag Manager (dostawca: Google). Dane wpisane w formularz nie trafiają do tych narzędzi.</p>
+        <!-- Przycisk zostanie podłączony do CMP (Cookiebot) na spotkaniu 3. -->
+        <button id="zmien-zgody" class="przycisk-obrys" type="button">Zmień ustawienia zgód</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Przycisk pływający: tylko na telefonie, po przewinięciu hero, ukryty przy formularzu -->
+  <div id="sticky-cta" class="sticky" hidden>
+    <a id="cta-sticky" class="cta cta--pelny" href="#wycena" data-cta-location="sticky_mobile">Poproś o bezpłatną wycenę</a>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
