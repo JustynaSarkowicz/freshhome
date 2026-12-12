@@ -126,10 +126,36 @@
     wyslijSygnal({ event: 'lead_success', form_id: FORM_ID });
   });
 
-  /* ---------- Zmiana zgód (Cookiebot – spotkanie 3) ---------- */
-  // Otwiera okno zgód Cookiebota. Dopóki Cookiebot nie jest zainstalowany, kliknięcie nic nie robi.
+  /* ---------- Zgody (Cookiebot ładowany przez GTM) ---------- */
+  // Przycisk „Ustawienia prywatności” ponownie otwiera baner zgód.
   document.getElementById('zmien-zgody').addEventListener('click', function () {
-    if (window.Cookiebot) window.Cookiebot.renew();
+    if (window.Cookiebot && typeof window.Cookiebot.renew === 'function') window.Cookiebot.renew();
+  });
+
+  // Cofnięcie zgody: po zapisaniu nowej decyzji porównujemy ją z poprzednią.
+  // Przeładowanie tylko wtedy, gdy wcześniej udzielona kategoria została cofnięta,
+  // żeby wcześniej załadowane biblioteki (GA4, później Meta i Clarity) przestały działać.
+  // Bez pętli: po przeładowaniu pierwsze zdarzenie tylko zapisuje stan wyjściowy.
+  var KATEGORIE = ['preferences', 'statistics', 'marketing'];
+  var poprzedniStan = null;
+
+  function biezacyStan() {
+    var c = (window.Cookiebot && window.Cookiebot.consent) || {};
+    var stan = {};
+    KATEGORIE.forEach(function (k) { stan[k] = !!c[k]; });
+    return stan;
+  }
+
+  // Jeśli Cookiebot zdążył się załadować przed tym skryptem, od razu zapamiętujemy stan.
+  if (window.Cookiebot && window.Cookiebot.hasResponse) poprzedniStan = biezacyStan();
+
+  window.addEventListener('CookiebotOnConsentReady', function () {
+    var nowy = biezacyStan();
+    var cofnieto = poprzedniStan !== null && KATEGORIE.some(function (k) {
+      return poprzedniStan[k] && !nowy[k];
+    });
+    poprzedniStan = nowy;
+    if (cofnieto) window.location.reload();
   });
 
   /* ---------- 3. Przycisk pływający (telefon) ---------- */
