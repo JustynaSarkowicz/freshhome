@@ -3,11 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google Tag Manager – jedyny sposób instalacji GA4 i Cookiebota na tej stronie. Kontener: GTM-TBBZLC5J. -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-TBBZLC5J');</script>
+  <!-- End Google Tag Manager -->
   <title>FreshHome – pranie tapicerki z dojazdem w Krakowie</title>
   <meta name="description" content="Projekt edukacyjny. Pranie tapicerki, materacy i dywanów z dojazdem w Krakowie – orientacyjny cennik i bezpłatna wycena e-mailem.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TBBZLC5J"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
 
   <!-- Pasek informacyjny: stale widoczny u góry strony -->
   <div class="pasek" role="note">
@@ -70,7 +81,8 @@
           </ul>
           <a id="cta-cennik" class="cta" href="#wycena" data-cta-location="cennik">Poproś o bezpłatną wycenę</a>
         </div>
-        <div class="karta">
+        <!-- id="cennik-tabela": mniejszy blok dla reguły Widoczność elementu w GTM (section_view, section_id = cennik) -->
+        <div id="cennik-tabela" class="karta">
           <table class="cennik">
             <caption>Cennik orientacyjny <span>(ceny brutto)</span></caption>
             <tbody>
@@ -237,8 +249,8 @@
       <div id="cookies">
         <h2 class="stopka__tytul">Cookies i narzędzia analityczne</h2>
         <p>Po Twojej zgodzie używamy: Google Analytics 4 (dostawca: Google) i Microsoft Clarity (dostawca: Microsoft) (zgoda analityczna – statystyki ruchu, mapy cieplne i nagrania sesji) oraz Meta Pixel (dostawca: Meta; zgoda marketingowa – pomiar w scenariuszu kampanii na Facebooku). Tagami zarządza Google Tag Manager (dostawca: Google). Dane wpisane w formularz nie trafiają do tych narzędzi.</p>
-        <!-- Przycisk zostanie podłączony do CMP (Cookiebot) na spotkaniu 3. -->
-        <button id="zmien-zgody" class="przycisk-obrys" type="button">Zmień ustawienia zgód</button>
+        <!-- Otwiera ponownie baner Cookiebota (Cookiebot.renew()), także po jego zamknięciu. -->
+        <button id="zmien-zgody" class="przycisk-obrys" type="button">Ustawienia prywatności</button>
       </div>
     </div>
   </footer>
