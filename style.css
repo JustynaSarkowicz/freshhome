@@ -218,6 +218,8 @@ fieldset:disabled input, fieldset:disabled select, fieldset:disabled textarea { 
 
 @media (max-width: 767px) {
   .menu { margin-left: -16px; }
+  /* Ikona zgód Cookiebota nad przyklejonym CTA, żeby go nie zasłaniała */
+  #CookiebotWidget { bottom: 84px !important; }
 }
 
 @media (min-width: 768px) {
