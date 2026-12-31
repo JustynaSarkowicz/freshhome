@@ -110,6 +110,10 @@
     });
   });
 
+  // Pierwsze kliknięcie „Wyślij” nie może przepaść: bez tego opuszczenie pola przy mousedown
+  // pokazuje komunikat o błędzie, przycisk przesuwa się w dół i kliknięcie trafia obok niego.
+  przycisk.addEventListener('mousedown', function (e) { e.preventDefault(); });
+
   // WYSŁANIE: nie ma żądania do serwera – preventDefault zatrzymuje domyślne wysłanie formularza.
   form.addEventListener('submit', function (e) {
     e.preventDefault();
