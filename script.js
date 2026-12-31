@@ -77,6 +77,18 @@
     }
     if (!f.stopien.value) b.stopien = 'Wybierz stopień zabrudzenia.';
     if (f.opis.value.length > 500) b.opis = 'Opis może mieć maksymalnie 500 znaków.';
+
+    // Zgodność z walidacją HTML: pole, które przeglądarka uznaje za błędne
+    // (np. test@.example.com albo 2,3 m² przy kroku 0,5), nie może dać sukcesu.
+    if (!b.email && !f.email.validity.valid) b.email = 'Wpisz poprawny adres e-mail, np. anna@example.com.';
+    if (f.rodzaj.value === 'dywan' && !b.powierzchnia && !f.powierzchnia.validity.valid) {
+      b.powierzchnia = f.powierzchnia.validity.stepMismatch
+        ? 'Podaj powierzchnię co 0,5 m², np. 2 albo 2,5.'
+        : 'Podaj powierzchnię dywanu od 1 do 40 m².';
+    }
+    Object.keys(f).forEach(function (nazwa) {
+      if (!b[nazwa] && !f[nazwa].disabled && !f[nazwa].validity.valid) b[nazwa] = 'Sprawdź to pole.';
+    });
     return b;
   }
 
