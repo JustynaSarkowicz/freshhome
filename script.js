@@ -174,6 +174,35 @@
     if (cofnieto) window.location.reload();
   });
 
+  // Clarity: po przeładowaniu strony Clarity zgłaszało ad_Storage = granted także przy
+  // odrzuconym marketingu (test 31.12.2026). Gdy Clarity się uruchomi, przekazujemy mu
+  // stan zgód z Cookiebota przez Consent API v2 – tylko jeśli się różni.
+  function zgodaDlaClarity() {
+    var c = (window.Cookiebot && window.Cookiebot.consent) || {};
+    return {
+      ad_Storage: c.marketing ? 'granted' : 'denied',
+      analytics_Storage: c.statistics ? 'granted' : 'denied'
+    };
+  }
+
+  var probyClarity = 0;
+  var czekajNaClarity = setInterval(function () {
+    probyClarity += 1;
+    if (typeof window.clarity === 'function') {
+      clearInterval(czekajNaClarity);
+      // Wywołanie zwrotne „metadata” działa dopiero po uruchomieniu Clarity.
+      window.clarity('metadata', function (dane, aktualizacja, zgoda) {
+        var stan = zgodaDlaClarity();
+        if (!zgoda || zgoda.ad_Storage !== stan.ad_Storage || zgoda.analytics_Storage !== stan.analytics_Storage) {
+          window.clarity('consentv2', stan);
+        }
+      }, false, true, true);
+    } else if (probyClarity > 60) {
+      // Po 30 s bez Clarity (brak zgody na statystykę) przestajemy sprawdzać.
+      clearInterval(czekajNaClarity);
+    }
+  }, 500);
+
   /* ---------- 3. Przycisk pływający (telefon) ---------- */
   // Pokazujemy go, gdy przycisk w hero zniknie z ekranu, i chowamy, gdy formularz jest widoczny.
   var sticky = document.getElementById('sticky-cta');
